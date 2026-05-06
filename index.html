@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Second Brain — Obsidian × Gemini</title>
+  <meta name="description" content="AI-powered second brain that reads your Obsidian vault and uses Gemini to structure, expand, and interlink your ideas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav">
+    <div class="nav-brand">
+      <span class="nav-logo">🧠</span>
+      <span class="nav-title">Second Brain</span>
+      <span class="nav-badge">× Gemini</span>
+    </div>
+    <div class="nav-links">
+      <a href="#/" class="nav-link active" data-route="/" id="nav-dashboard">
+        <span class="nav-icon">◉</span> Dashboard
+      </a>
+      <a href="#/graph" class="nav-link" data-route="/graph" id="nav-graph">
+        <span class="nav-icon">⬡</span> Graph
+      </a>
+      <a href="#/ai" class="nav-link" data-route="/ai" id="nav-ai">
+        <span class="nav-icon">✦</span> AI Center
+      </a>
+    </div>
+    <div class="nav-status" id="vault-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Connecting...</span>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="app" class="app-container">
+    <!-- Pages render here -->
+  </main>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Ambient Background -->
+  <canvas id="ambient-canvas" class="ambient-canvas"></canvas>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
